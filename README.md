@@ -44,7 +44,10 @@ Sistema simples de cálculo de média escolar com classificação automática do
 
 ## 💡 Exemplo de Uso
 Qual o seu nome? Matheus 
-Digite sua nota do primeiro bimestre: 6.7 Digite sua nota do segundo bimestre: 7.3 Digite sua nota do terceiro bimestre: 8.5 Digite sua nota do quarto bimestre: 9
+Digite sua nota do primeiro bimestre: 6.7 
+Digite sua nota do segundo bimestre: 7.3
+Digite sua nota do terceiro bimestre: 8.5
+Digite sua nota do quarto bimestre: 9
 
 Sua media: 7.88 Voce esta aprovado, parabens!
 
